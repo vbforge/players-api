@@ -184,3 +184,17 @@ java -jar target/players-api-0.0.1-SNAPSHOT.jar
 That database also needs to exist: `CREATE DATABASE players_api_db;`
 
 Once it starts, open http://localhost:8084/swagger-ui.html, then run the Postman collection.
+
+---
+
+### Quick self check:
+ - why localhost doesn't work inside a container?
+ - what the multi-stage Docker build does?
+ - why the entities and DTOs are separate?
+ - what the transaction annotations do?
+ - how the pipeline decides whether to push?
+
+### Next steps could be considered:
+- add controller tests with MockMvc
+- Flyway
+- pagination

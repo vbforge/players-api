@@ -1,5 +1,10 @@
 # players-api
 
+[![CI/CD](https://github.com/vbforge/players-api/actions/workflows/ci-cd.yml/badge.svg?branch=main)](https://github.com/vbforge/players-api/actions/workflows/ci-cd.yml)
+[![Docker Hub](https://img.shields.io/docker/v/vladbogdadocker/players-api?label=docker%20hub&sort=semver)](https://hub.docker.com/r/vladbogdadocker/players-api)
+![Java](https://img.shields.io/badge/Java-21-blue)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-4.2-brightgreen)
+
 Spring Boot 4 / Java 21 REST API for managing football **clubs** and **players**.
 3-layer architecture (controller → service → repository), MapStruct DTO mapping, Bean Validation,
 Swagger UI, MySQL (Docker) with an in-memory H2 fallback.

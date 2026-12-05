@@ -79,7 +79,6 @@ docker compose -f docker-compose.remote.yml logs -f players-api-service
 docker compose -f docker-compose.remote.yml down      # add -v to wipe the DB
 ```
 It shares container names with the local `docker-compose.yml`, so run only one of them at a time. 
-See `README_DOCKERHUB.md` for building, pushing and updating the image.
 
 
 ## Configuration

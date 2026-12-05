@@ -1,0 +1,8 @@
+target/
+.idea/
+*.iml
+.env
+.vscode/
+helper_documentations/
+
+helper_documentations/

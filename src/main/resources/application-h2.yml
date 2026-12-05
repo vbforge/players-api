@@ -1,0 +1,10 @@
+# Profile "h2": in-memory database, no Docker / MySQL needed. Data is lost on restart.
+spring:
+  datasource:
+    url: jdbc:h2:mem:players_api_db;DB_CLOSE_DELAY=-1
+    driver-class-name: org.h2.Driver
+    username: sa
+    password: ""
+  jpa:
+    hibernate:
+      ddl-auto: create-drop

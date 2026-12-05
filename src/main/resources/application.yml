@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: players-api
+
+  # MySQL by default. Every value can be overridden with an environment variable.
+  # Local run  -> localhost:3307 (the port docker-compose publishes for MySQL)
+  # In compose -> DB_HOST=mysql, DB_PORT=3306 (set in docker-compose.yml)
+  datasource:
+    url: jdbc:mysql://${DB_HOST:localhost}:${DB_PORT:3307}/${DB_NAME:players_api_db}?allowPublicKeyRetrieval=true&useSSL=false&serverTimezone=UTC
+    username: ${DB_USERNAME:players}
+    password: ${DB_PASSWORD:players}
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+
+server:
+  port: 8084
+
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html
